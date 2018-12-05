@@ -77,7 +77,7 @@
       
       Выходная спецификация должна быть составлена в тех же ед.измерения, что и входная
 
-.. image:: https://raw.githubusercontent.com/Siyet/analog/master/documentation/source/_static/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC.jpg
+      .. image:: https://raw.githubusercontent.com/Siyet/analog/master/documentation/source/_static/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC.jpg
 
   4. Сохранение результатов
     
